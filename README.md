@@ -4,7 +4,7 @@ I'm a software engineer with 12 years of experience building web products and cr
 
 I like figuring out which problems are worth solving, shaping the product and technical decisions, and following through after launch. I care about how a product feels to use today and how easy it will be to change six months from now.
 
-At ClickUp, I work on how links appear in rich text across Docs, Chat, and tasks. When you paste a link to a pull request, you can see its status, approvals, and checks right in the editor. ClickUp renders millions of link previews like this every month.
+I work on rich text editing across Docs, Chat, tasks, and comments in ClickUp, a workspace millions of people use for their day-to-day work. I help people see what’s behind a link without leaving the editor.
 
 ![A GitHub link expands into a pull request card showing its status, approvals, and checks](./preview.svg)
 
