@@ -8,6 +8,6 @@ I work on rich text editing across Docs, Chat, tasks, and comments in ClickUp, a
 
 ![A GitHub link expands into a pull request card showing its status, approvals, and checks](./preview.svg)
 
-![Frontend: TypeScript, JavaScript, React, Angular, Next.js. Backend: Node.js, GraphQL, Python. Mobile: Swift, Kotlin. AI and developer tools: Claude, Playwright, GitHub Actions.](./stack.svg)
+![Core: TypeScript, JavaScript, React, Angular, Next.js. Additional experience: Node.js, GraphQL, Python, React Native, Expo, Swift, Kotlin. Developer tools: Claude, Codex, Playwright, GitHub Actions.](./stack.svg)
 
 [LinkedIn](https://www.linkedin.com/in/srholnkv/)
