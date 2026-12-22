@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216">
+<title>From a link to a pull request preview</title>
+<defs>
+<radialGradient id="bg" cx=".8" cy=".1" r=".9"><stop stop-color="#29264a"/><stop offset="1" stop-color="#10121b"/></radialGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#aaaaff" opacity=".17"/></pattern>
+</defs>
+<style>
+text{font-family:Arial,sans-serif;fill:#eff1ff}
+.mono{font:15px monospace;fill:#adb7d3}
+.line{animation:line 7s infinite}
+.card{animation:card 7s infinite}
+.done{animation:done 7s infinite}
+@keyframes line{0%,16%,100%{transform:translateY(56px)}26%,90%{transform:none}}
+@keyframes card{0%,18%,99%,100%{opacity:0;transform:translateY(9px)}30%,89%{opacity:1;transform:none}}
+@keyframes done{0%,32%,95%,100%{opacity:0}42%,89%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.card,.line,.done{animation:none}}
+</style>
+<rect width="840" height="216" rx="14" fill="url(#bg)"/><rect width="840" height="216" fill="url(#grid)"/>
+<g class="line"><g transform="translate(106 33)" fill="none" stroke="#adabff" stroke-width="2" stroke-linecap="round"><path d="M8 5L12 1a5 5 0 0 1 7 7l-4 4M12 11l-4 4a5 5 0 0 1-7-7l4-4M6 11l8-6"/></g>
+<text x="142" y="47" class="mono" style="fill:#c0c3ff">github.com/orbit/editor/pull/248</text></g>
+<g class="card">
+<rect x="96" y="66" width="648" height="122" rx="13" fill="#1b1e2c" stroke="#41455d"/>
+<g transform="translate(119 86)" fill="none" stroke="#69e2af" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="4" r="3"/><circle cx="4" cy="23" r="3"/><circle cx="22" cy="23" r="3"/><path d="M4 7v13M22 20v-9q0-7-7-7h-3m4-4-4 4 4 4"/></g>
+<text x="162" y="106" font-size="21" font-weight="bold">Keep the cursor in place after paste</text>
+<text x="162" y="134" class="mono">orbit / editor   #248</text>
+<rect x="646" y="84" width="75" height="28" rx="14" fill="#163a34"/><text x="683" y="103" font-size="15" text-anchor="middle" style="fill:#74eabe">Open</text>
+<g class="done"><path d="M163 161l4 4 9-10m154 6 4 4 9-10" fill="none" stroke="#69e2af" stroke-width="2.5"/><text x="186" y="166" font-size="16">2 approvals</text><text x="353" y="166" font-size="16">8 checks passed</text></g>
+<text x="609" y="166" class="mono" style="fill:#78dfae">+42</text><text x="661" y="166" class="mono" style="fill:#ff94a0">−16</text>
+</g></svg>
