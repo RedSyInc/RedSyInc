@@ -1,14 +1,12 @@
 ## Hi, I'm Serhii
 
-I'm a software engineer with a frontend background and a strong interest in product engineering.
+I'm a software engineer with 12 years of experience building web products and cross-platform mobile apps across SaaS, fintech, and digital media. My background is in frontend engineering, and I also work on backend services and native mobile integrations.
 
-Over the past 12 years, I've built everything from accounting software and streaming TV apps to real-time collaboration tools.
+I like figuring out which problems are worth solving, shaping the product and technical decisions, and following through after launch. I care about how a product feels to use today and how easy it will be to change six months from now.
 
-I enjoy figuring out what to build, how to build it, and whether it actually made things better for the people using it.
+At ClickUp, I work on how links appear in rich text across Docs, Chat, and tasks. When you paste a link to a pull request, you can see its status, approvals, and checks right in the editor. ClickUp renders millions of link previews like this every month.
 
 ![A GitHub link expands into a pull request card showing its status, approvals, and checks](./preview.svg)
-
-I redesigned a link preview platform that handles over 1.5 million links a month. Other teams could then ship new integrations in days instead of weeks.
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="32" height="32">&nbsp;
