@@ -1,10 +1,10 @@
 ## Hi, I'm Serhii
 
-I'm a software engineer with 12 years of experience building web products and cross-platform mobile apps across SaaS, fintech, and digital media. My background is in frontend engineering, and I also work on backend services and native mobile integrations.
+I'm a software engineer with 12 years of experience building products across SaaS, fintech, and digital media. Frontend is my specialty, but I've also built backend services and mobile apps.
 
 I like figuring out which problems are worth solving, shaping the product and technical decisions, and following through after launch. I care about how a product feels to use today and how easy it will be to change six months from now.
 
-I work on rich text editing across Docs, Chat, tasks, and comments in ClickUp, a workspace millions of people use for their day-to-day work. I help people see what’s behind a link without leaving the editor.
+I work on rich text editing in documents, chats, tasks, and comments for a collaboration platform used by millions of people. One example is link previews that let people see what’s behind a link without leaving the editor.
 
 ![A GitHub link expands into a pull request card showing its status, approvals, and checks](./preview.svg)
 
