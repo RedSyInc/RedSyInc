@@ -6,7 +6,7 @@ I like figuring out which problems are worth solving, shaping the product and te
 
 I work on rich text editing in documents, chats, tasks, and comments for a collaboration platform used by millions of people. One example is link previews that let people see what’s behind a link without leaving the editor.
 
-![A GitHub link expands into a pull request card showing its status, approvals, and checks](./preview.svg)
+![Serhii pastes a GitHub link into a chat reply and sends a pull request preview with approvals and checks](./preview.svg)
 
 ![Core: TypeScript, JavaScript, React, Angular, Next.js. Additional experience: Node.js, GraphQL, Python, React Native, Expo, Swift, Kotlin. Developer tools: Claude, Codex, Playwright, GitHub Actions.](./stack.svg)
 

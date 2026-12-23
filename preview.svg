@@ -1,29 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="216" viewBox="0 0 840 216">
-<title>From a link to a pull request preview</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="356" viewBox="0 0 840 356" role="img" aria-labelledby="title desc">
+<title id="title">From a pasted link to a pull request preview</title>
+<desc id="desc">Alex asks about an editor fix. Serhii types a reply and pastes a GitHub link. A loading placeholder becomes a pull request card, then Serhii sends the message.</desc>
 <defs>
-<radialGradient id="bg" cx=".8" cy=".1" r=".9"><stop stop-color="#29264a"/><stop offset="1" stop-color="#10121b"/></radialGradient>
-<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#aaaaff" opacity=".17"/></pattern>
+  <radialGradient id="bg" cx=".94" cy="0" r="1"><stop stop-color="#262442"/><stop offset="1" stop-color="#111421"/></radialGradient>
+  <g id="avatar">
+    <circle r="22" fill="currentColor"/>
+    <circle cx="16" cy="15" r="6" fill="#62ddb1" stroke="#141626" stroke-width="3"/>
+  </g>
+  <path id="check" d="m0 5 4 4 9-10" fill="none" stroke="#75e7b8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </defs>
 <style>
-text{font-family:Arial,sans-serif;fill:#eff1ff}
-.mono{font:15px monospace;fill:#adb7d3}
-.line{animation:line 7s infinite}
-.card{animation:card 7s infinite}
-.done{animation:done 7s infinite}
-@keyframes line{0%,16%,100%{transform:translateY(56px)}26%,90%{transform:none}}
-@keyframes card{0%,18%,99%,100%{opacity:0;transform:translateY(9px)}30%,89%{opacity:1;transform:none}}
-@keyframes done{0%,32%,95%,100%{opacity:0}42%,89%{opacity:1}}
-@media(prefers-reduced-motion:reduce){.card,.line,.done{animation:none}}
+text{font:19px Arial,sans-serif;fill:#eef1ff}
+.bold{font-weight:bold}
+.small{font-size:15px;fill:#a9b0cc}
+.link{fill:#b7b2ff;font-size:17px}
+.meta{font-size:16px;fill:#cad1e8}
+.draft,.loading,.caret{opacity:0}
+@media (prefers-reduced-motion:no-preference){
+  .scene,.thread,.draft,.author,.message,.link,.loading,.card,.send,.typed,.caret{animation:12s ease-in-out infinite}
+  .scene{animation-name:fade}
+  .thread{animation-name:expand}
+  .draft{animation-name:compose}
+  .box{animation:resize 12s ease-in-out infinite}
+  .anchor{animation:anchor 12s ease-in-out infinite}
+  .typed{animation-name:type;animation-timing-function:steps(22,end)}
+  .caret{animation-name:cursor;animation-timing-function:steps(22,end)}
+  .link{animation-name:paste}
+  .loading{animation-name:load}
+  .card{animation-name:reveal}
+  .send{animation-name:press;transform-origin:774px 293px}
+  .message{animation-name:deliver}
+  .author{animation-name:appear}
+}
+@keyframes fade{0%,100%{opacity:0}5%,95%{opacity:1}}
+@keyframes expand{0%,30%{transform:translateY(108px)}35%,100%{transform:none}}
+@keyframes resize{0%,30%{height:87px}35%,100%{height:195px}}
+@keyframes anchor{0%,30%{transform:translateY(-108px)}35%,100%{transform:none}}
+@keyframes compose{0%,5%,66%,100%{opacity:0}9%,62%{opacity:1}}
+@keyframes type{0%,10%{clip-path:inset(0 100% 0 0)}26%,100%{clip-path:inset(0)}}
+@keyframes cursor{0%,10%{opacity:0;transform:none}10.01%{opacity:1;transform:none}26%,29%{opacity:1;transform:translateX(242px)}29.01%,100%{opacity:0;transform:translateX(242px)}}
+@keyframes paste{0%,29%{opacity:0}31%,100%{opacity:1}}
+@keyframes load{0%,34%,47%,100%{opacity:0}37%,44%{opacity:1}41%{opacity:.5}}
+@keyframes reveal{0%,45%{opacity:0;transform:translateY(5px)}49%,100%{opacity:1;transform:none}}
+@keyframes press{0%,59%,63%,100%{transform:none}61%{transform:scale(.82)}}
+@keyframes deliver{0%,62%{transform:translate(-38px,-20px)}68%,100%{transform:none}}
+@keyframes appear{0%,64%{opacity:0}69%,100%{opacity:1}}
 </style>
-<rect width="840" height="216" rx="14" fill="url(#bg)"/><rect width="840" height="216" fill="url(#grid)"/>
-<g class="line"><g transform="translate(106 33)" fill="none" stroke="#adabff" stroke-width="2" stroke-linecap="round"><path d="M8 5L12 1a5 5 0 0 1 7 7l-4 4M12 11l-4 4a5 5 0 0 1-7-7l4-4M6 11l8-6"/></g>
-<text x="142" y="47" class="mono" style="fill:#c0c3ff">github.com/orbit/editor/pull/248</text></g>
-<g class="card">
-<rect x="96" y="66" width="648" height="122" rx="13" fill="#1b1e2c" stroke="#41455d"/>
-<g transform="translate(119 86)" fill="none" stroke="#69e2af" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="4" r="3"/><circle cx="4" cy="23" r="3"/><circle cx="22" cy="23" r="3"/><path d="M4 7v13M22 20v-9q0-7-7-7h-3m4-4-4 4 4 4"/></g>
-<text x="162" y="106" font-size="21" font-weight="bold">Keep the cursor in place after paste</text>
-<text x="162" y="134" class="mono">orbit / editor   #248</text>
-<rect x="646" y="84" width="75" height="28" rx="14" fill="#163a34"/><text x="683" y="103" font-size="15" text-anchor="middle" style="fill:#74eabe">Open</text>
-<g class="done"><path d="M163 161l4 4 9-10m154 6 4 4 9-10" fill="none" stroke="#69e2af" stroke-width="2.5"/><text x="186" y="166" font-size="16">2 approvals</text><text x="353" y="166" font-size="16">8 checks passed</text></g>
-<text x="609" y="166" class="mono" style="fill:#78dfae">+42</text><text x="661" y="166" class="mono" style="fill:#ff94a0">−16</text>
-</g></svg>
+<rect width="840" height="356" rx="15" fill="url(#bg)"/>
+<text x="30" y="35" class="bold"><tspan fill="#aba4fc">#</tspan>  editor-team</text>
+<path d="M0 53H840" stroke="#34364e"/>
+<g fill="#9398b8"><circle cx="777" cy="28" r="2.5"/><circle cx="789" cy="28" r="2.5"/><circle cx="801" cy="28" r="2.5"/></g>
+<g class="scene">
+ <g class="thread">
+  <use href="#avatar" x="52" y="96" color="#ffbe94"/>
+  <text x="52" y="103" text-anchor="middle" class="bold" style="fill:#422531">A</text>
+  <text x="92" y="89" class="bold">Alex</text><text x="147" y="89" class="small">10:42</text>
+  <text x="92" y="116">Hey, is the editor fix ready?</text>
+  <g class="draft">
+   <rect class="box" x="28" y="136" width="784" height="195" rx="16" fill="#191d30" stroke="#7770bd" stroke-width="1.5"/>
+   <g class="anchor"><g class="send">
+    <rect x="751" y="270" width="46" height="46" rx="13" fill="#8476f4"/>
+    <path d="m763 282 24 11-24 11 3-11z" fill="white"/><path d="M765 293h11" stroke="#8476f4" stroke-width="2"/>
+   </g></g>
+  </g>
+  <g class="author">
+   <use href="#avatar" x="52" y="166" color="#aaa2ff"/>
+   <text x="52" y="173" text-anchor="middle" class="bold" style="fill:#251d55">S</text>
+   <text x="92" y="159" class="bold">Serhii</text><text x="159" y="159" class="small">10:43</text>
+  </g>
+  <g class="message">
+   <svg x="92" y="165" width="244" height="29">
+    <g class="typed" style="clip-path:inset(0);transform-box:view-box"><text y="21" textLength="242" lengthAdjust="spacingAndGlyphs" style="font:18px monospace">Yep, ready for review!</text></g>
+   </svg>
+   <path class="caret" d="M93 170v20" stroke="#c7bcff" stroke-width="2"/>
+   <text class="link" x="92" y="213">github.com/orbit/editor/pull/248</text>
+   <g class="loading" fill="#393f5a">
+    <rect x="92" y="226" width="677" height="108" rx="12" fill="#22273b"/>
+    <rect x="112" y="244" width="30" height="30" rx="8"/>
+    <rect x="155" y="245" width="318" height="16" rx="6"/>
+    <rect x="155" y="274" width="168" height="11" rx="5"/>
+    <rect x="155" y="302" width="272" height="12" rx="5"/>
+   </g>
+   <g class="card">
+    <rect x="92" y="226" width="677" height="108" rx="12" fill="#202539" stroke="#444c66"/>
+    <g transform="translate(115 246)" fill="none" stroke="#71e3b2" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="4" cy="4" r="3"/><circle cx="4" cy="23" r="3"/><circle cx="22" cy="23" r="3"/><path d="M4 7v13M22 20v-9q0-7-7-7h-3m4-4-4 4 4 4"/>
+    </g>
+    <text x="155" y="262" class="bold">Keep the cursor in place after paste</text>
+    <text x="155" y="286" class="small">orbit/editor · Pull request #248</text>
+    <rect x="674" y="242" width="74" height="28" rx="14" fill="#164036"/>
+    <text x="711" y="262" text-anchor="middle" style="font-size:16px;fill:#83f3c1">Open</text>
+    <use href="#check" x="156" y="305"/><text x="179" y="316" class="meta">2 approvals</text>
+    <use href="#check" x="305" y="305"/><text x="329" y="316" class="meta">8 checks passed</text>
+    <text x="670" y="316" class="meta" style="fill:#78dfae">+42</text><text x="715" y="316" class="meta" style="fill:#ff94a0">−16</text>
+   </g>
+  </g>
+ </g>
+</g>
+</svg>
